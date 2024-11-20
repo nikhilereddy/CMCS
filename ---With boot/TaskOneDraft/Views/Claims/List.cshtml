@@ -1,0 +1,136 @@
+﻿@model IEnumerable<TaskOneDraft.Models.Claims>
+
+@{
+    ViewData["Title"] = "Claims List";
+}
+
+<!-- Title of the page -->
+<h2 class="text-center">Claims List</h2>
+<h4 class="text-center">Programme Managers View to Oversee all Claims</h4>
+
+<!-- Table to display claims in a responsive manner -->
+<div class="table-responsive">
+    <table class="table table-hover table-bordered table-striped">
+        <thead class="thead-dark">
+            <tr>
+                <th>Id</th> <!-- Claim ID -->
+                <th>Lecturer ID</th> <!-- ID of the Lecturer -->
+                <th>First Name</th> <!-- Lecturer's First Name -->
+                <th>Last Name</th> <!-- Lecturer's Last Name -->
+                <th>Period Start</th> <!-- Start date of the claim period -->
+                <th>Period End</th> <!-- End date of the claim period -->
+                <th class="text-center">Hours Worked</th> <!-- Total Hours Worked -->
+                <th class="text-center">Rate/Hour</th> <!-- Hourly Rate for the Lecturer -->
+                <th class="text-center">Total Amount</th> <!-- Total amount calculated based on hours worked and rate per hour -->
+                <th>Description</th> <!-- Description of the work completed -->
+                <th>File</th> <!-- Column for file download links if supporting documents are attached -->
+                <th class="text-center">Status</th> <!-- Status of the claim (Approved, Rejected, or Pending) -->
+                <th class="text-center">Actions</th> <!-- Action buttons to approve or reject claims -->
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Loop through each claim in the model to populate the table -->
+            @foreach (var claim in Model)
+            {
+                <tr>
+                    <td>@claim.ID</td> <!-- Display Claim ID -->
+                    <td>@claim.LecturerID</td> <!-- Display Lecturer ID -->
+                    <td>@claim.FirstName</td> <!-- Display Lecturer's First Name -->
+                    <td>@claim.LastName</td> <!-- Display Lecturer's Last Name -->
+                    <td>@claim.ClaimsPeriodStart.ToShortDateString()</td> <!-- Display start date of claim period -->
+                    <td>@claim.ClaimsPeriodEnd.ToShortDateString()</td> <!-- Display end date of claim period -->
+                    <td class="text-center">@claim.HoursWorked</td> <!-- Display hours worked -->
+                    <td class="text-center">@claim.RateHour</td> <!-- Display hourly rate -->
+                    <td class="text-center">@claim.TotalAmount</td> <!-- Display total amount for the claim -->
+                    <td>@claim.DescriptionOfWork</td> <!-- Display description of work -->
+                    <!-- Check if there is a supporting document, if so provide a download link, else show 'N/A' -->
+                    <td>
+                        @if (claim.SupportingDocuments != null)
+                        {
+                            <a href="@Url.Action("DownloadFile", new { id = claim.ID })">Download</a> <!-- Link to download file -->
+                        }
+                        else
+                        {
+                            <p>N/A</p> <!-- No file available -->
+                        }
+                    </td>
+
+                    <!-- Display claim status icon based on whether the claim is approved, rejected, or pending -->
+                    <td class="text-center">
+                        <span title="@(claim.ClaimStatus)">
+                            @if (claim.ClaimStatus == "Approve")
+                            {
+                                <i class="fas fa-check" style="color: green;"></i> <!-- Green checkmark for approved claimss -->
+                            }
+                            else if (claim.ClaimStatus == "Rejected")
+                            {
+                                <i class="fas fa-times" style="color: red;"></i> <!-- Red cross for rejected claims -->
+                            }
+                            else
+                            {
+                                <i class="fas fa-exclamation-triangle" style="color: orange;"></i> <!-- Orange warning for pending claims -->
+                            }
+                        </span>
+                    </td>
+
+                    <!-- Action buttons to either approve or reject the claim -->
+                    <td class="text-center">
+                        <a href="@Url.Action("Approve", new { id = claim.ID })" class="btn btn-outline-success btn-sm" title="Approve">
+                            <i class="fas fa-check"></i> <!-- Approve button with checkmark icon -->
+                        </a>
+                        <a href="@Url.Action("Reject", new { id = claim.ID })" class="btn btn-outline-danger btn-sm" title="Reject">
+                            <i class="fas fa-times"></i> <!-- Reject button with cross icon -->
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/js/all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+
+    <!-- Design the toastr notifications -->
+    <style>
+        .toast-custom {
+            font-size: 20px;
+            width: 400px;
+        }
+    </style>
+    <script>
+        $(document).ready(function () {
+            var message = '@TempData["Message"]';
+            var messageType = '@TempData["MessageType"]';
+
+            if (message) {
+                if (messageType === 'success') {
+                    toastr.success(message, 'Success', {
+                        "positionClass": "toast-top-right",
+                        "timeOut": "5000",
+                        "closeButton": true,
+                        "progressBar": true
+                    });
+                } else if (messageType === 'error') {
+                    toastr.error(message, 'Error', {
+                        "positionClass": "toast-top-right",
+                        "timeOut": "5000",
+                        "closeButton": true,
+                        "progressBar": true
+                    });
+                }
+            }
+
+            // Refresh the page when Approve or Reject is clicked
+            $('.btn-success, .btn-danger').on('click', function () {
+                setTimeout(function () {
+                    location.reload();
+                }, 1000); // Adjust the delay as necessary
+            });
+        });
+    </script>
+}

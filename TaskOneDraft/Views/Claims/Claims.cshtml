@@ -1,0 +1,166 @@
+﻿@model TaskOneDraft.Models.Claims
+
+@{
+    ViewData["Title"] = "Claims"; // Set the title of the page
+}
+
+<div class="claims-container">
+    <!-- Main container for the claim submission form -->
+    <h2 class="claims-title">Submit Your Claim</h2> <!-- Page title -->
+    <p class="claims-description">Please complete the form below to submit your claim. Ensure all fields are correctly filled in.</p> <!-- Description text -->
+
+    <form asp.action="SubmitClaim" method="post" enctype="multipart/form-data" id="claimForm" class="claims-form">
+        <!-- Form to submit a claim, uses POST method and allows file upload -->
+        <div class="row">
+            <!-- Row to organize form elements -->
+            <div class="col-md-6">
+                <!-- Column for the first half of the form -->
+                <div class="form-group">
+                    <label asp-for="LecturerID">Lecturer ID</label> <!-- Label for Lecturer ID -->
+                    <input asp-for="LecturerID" class="form-control" placeholder="Enter your Lecturer ID" required /> <!-- Input field for Lecturer ID with validation and placeholder -->
+                    <span asp-validation-for="LecturerID" class="text-danger"></span> <!-- Validation message for Lecturer ID -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for first name input -->
+                <div class="form-group">
+                    <label asp-for="FirstName">First Name</label> <!-- Label for First Name -->
+                    <input asp-for="FirstName" class="form-control" placeholder="Enter your First Name" required /> <!-- Input field for First Name with validation and placeholder -->
+                    <span asp-validation-for="FirstName" class="text-danger"></span> <!-- Validation message for First Name -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for last name input -->
+                <div class="form-group">
+                    <label asp-for="LastName">Last Name</label> <!-- Label for Last Name -->
+                    <input asp-for="LastName" class="form-control" placeholder="Enter your Last Name" required /> <!-- Input field for Last Name with validation and placeholder -->
+                    <span asp-validation-for="LastName" class="text-danger"></span> <!-- Validation message for Last Name -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for claim start date input -->
+                <div class="form-group">
+                    <label asp-for="ClaimsPeriodStart">Claim Start Date</label> <!-- Label for Claim Start Date -->
+                    <input asp-for="ClaimsPeriodStart" type="date" class="form-control" required /> <!-- Date picker for Claim Start Date -->
+                    <span asp-validation-for="ClaimsPeriodStart" class="text-danger"></span> <!-- Validation message for Claim Start Date -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for claim end date input -->
+                <div class="form-group">
+                    <label asp-for="ClaimsPeriodEnd">Claim End Date</label> <!-- Label for Claim End Datee -->
+                    <input asp-for="ClaimsPeriodEnd" type="date" class="form-control" required /> <!-- Date picker for Claim End Date -->
+                    <span asp-validation-for="ClaimsPeriodEnd" class="text-danger"></span> <!-- Validation message for Claim End Date -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for hours worked input -->
+                <div class="form-group">
+                    <label asp-for="HoursWorked">Hours Worked</label> <!-- Label for Hours Worked -->
+                    <input asp-for="HoursWorked" class="form-control" id="hoursWorked" required /> <!-- Input field for Hours Worked with validation -->
+                    <span asp-validation-for="HoursWorked" class="text-danger"></span> <!-- Validation message for Hours Worked -->
+                </div>
+            </div>
+            <div class="col-md-6">
+                <!-- Column for rate per hour input -->
+                <div class="form-group">
+                    <label asp-for="RateHour">Rate Per Hour</label> <!-- Label for Rate Per Hour -->
+                    <input asp-for="RateHour" class="form-control" id="ratePerHour" required /> <!-- Input field for Rate Per Hour with validation -->
+                    <span asp-validation-for="RateHour" class="text-danger"></span> <!-- Validation message for Rate Per Hour -->
+                </div>
+            </div>
+            <div class="col-md-12">
+                <!-- Column for description of work input -->
+                <div class="form-group">
+                    <label asp-for="DescriptionOfWork">Description Of Work</label> <!-- Label for Description of Work -->
+                    <textarea asp-for="DescriptionOfWork" class="form-control" placeholder="Provide a detailed description of the work done" required></textarea> <!-- Text area for the work description with validation -->
+                    <span asp-validation-for="DescriptionOfWork" class="text-danger"></span> <!-- Validation message for Descriptionn of Work -->
+                </div>
+            </div>
+            <div class="col-md-12">
+                <!-- Column for supporting documents input -->
+                <div class="form-group">
+                    <label>Supporting Documents</label> <!-- Label for file input -->
+                    <input type="file" name="supportingDocument" class="form-control" /> <!-- Input field for uploading supporting documents -->
+                </div>
+            </div>
+        </div>
+
+        <input asp-for="UserID" type="hidden" /> <!-- Hidden input for User ID -->
+        <input asp-for="ClaimStatus" type="hidden" /> <!-- Hidden input for Claim Status -->
+
+        <div class="form-group mt-3">
+            <!-- Submit button with margin-top -->
+            <button type="submit" class="btn btn-primary btn-block">Submit Claim</button> <!-- Submit button -->
+        </div>
+    </form>
+</div>
+
+
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+
+    <script>
+        $(document).ready(function () {
+            $('#claimForm').on('submit', function (event) {
+                event.preventDefault();
+
+                // Clear previous toastr messages
+                toastr.clear();
+
+                // Validate required fields
+                var isValid = true;
+                $('#claimForm input[required]').each(function () {
+                    if ($(this).val() === '') {
+                        isValid = false;
+                        return false; // Break out of the loop
+                    }
+                });
+
+                if (!isValid) {
+                    toastr.error('Error: Details missing. Please fill in all required fields.', 'Form Error', {
+                        "positionClass": "toast-top-right",
+                        "timeOut": "5000",
+                        "closeButton": true,
+                        "progressBar": true
+                    });
+                    return; // Prevent further execution
+                }
+
+                // If valid, calculate total amount
+                var hoursWorked = parseFloat($('#hoursWorked').val()) || 0;
+                var ratePerHour = parseFloat($('#ratePerHour').val()) || 0;
+                var totalAmount = hoursWorked * ratePerHour;
+
+                // Show amount calculated toastr
+                toastr.success('Total amount due: ' + totalAmount.toFixed(2), 'Amount Calculated', {
+                    "positionClass": "toast-top-right",
+                    "timeOut": "5000",
+                    "closeButton": true,
+                    "progressBar": true
+                });
+
+                // Show submission success toastr after a delay
+                setTimeout(function () {
+                    toastr.success('Claim has been submitted successfully!', 'Submission Successful', {
+                        "positionClass": "toast-top-right",
+                        "timeOut": "5000",
+                        "closeButton": true,
+                        "progressBar": true
+                    });
+
+                    // Delay form submission to allow toastr to show
+                    setTimeout(function () {
+                        $('#claimForm')[0].submit();
+                    }, 1000);
+                }, 1000);
+            });
+        });
+    </script>
+}

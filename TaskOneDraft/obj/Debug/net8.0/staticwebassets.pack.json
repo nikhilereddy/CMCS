@@ -1,0 +1,369 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\TaskOneDraft.bundle.scp.css",
+      "PackagePath": "staticwebassets\\TaskOneDraft.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\bootstrap.css",
+      "PackagePath": "staticwebassets\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\bootstrap.min (1).css",
+      "PackagePath": "staticwebassets\\bootstrap.min (1).css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\bootstrap.min (2).css",
+      "PackagePath": "staticwebassets\\bootstrap.min (2).css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\Lecture1.jpg",
+      "PackagePath": "staticwebassets\\images\\Lecture1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\Lecture2.jpg",
+      "PackagePath": "staticwebassets\\images\\Lecture2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\Lecture3.jpg",
+      "PackagePath": "staticwebassets\\images\\Lecture3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\lecture4.jpg",
+      "PackagePath": "staticwebassets\\images\\lecture4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\lecture5.jpg",
+      "PackagePath": "staticwebassets\\images\\lecture5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\images\\lecture6.jpg",
+      "PackagePath": "staticwebassets\\images\\lecture6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\0275a2ce-7f8c-4580-b099-b98ed3dea43e.pdf",
+      "PackagePath": "staticwebassets\\uploads\\0275a2ce-7f8c-4580-b099-b98ed3dea43e.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\0a2798ca-cc8e-474c-8ffa-0e1dd4e868b3.png",
+      "PackagePath": "staticwebassets\\uploads\\0a2798ca-cc8e-474c-8ffa-0e1dd4e868b3.png"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt",
+      "PackagePath": "staticwebassets\\uploads\\16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\180cfef2-49c0-41df-bf8c-e17134641027.pdf",
+      "PackagePath": "staticwebassets\\uploads\\180cfef2-49c0-41df-bf8c-e17134641027.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\2a40bbcf-e5d8-40ed-8fc1-b59c6506639d.pdf",
+      "PackagePath": "staticwebassets\\uploads\\2a40bbcf-e5d8-40ed-8fc1-b59c6506639d.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\3538b5d2-e15d-4b4f-89cb-74e6f0c91e7b.pdf",
+      "PackagePath": "staticwebassets\\uploads\\3538b5d2-e15d-4b4f-89cb-74e6f0c91e7b.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\4493276a-f0e7-4a60-b382-0a08a5cb52e5.pdf",
+      "PackagePath": "staticwebassets\\uploads\\4493276a-f0e7-4a60-b382-0a08a5cb52e5.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\7b3e6fa3-06b2-4b4b-9953-eefee477f93d.pdf",
+      "PackagePath": "staticwebassets\\uploads\\7b3e6fa3-06b2-4b4b-9953-eefee477f93d.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\bcdb8e19-6591-403d-a0f0-e0a65c6ea55d.pdf",
+      "PackagePath": "staticwebassets\\uploads\\bcdb8e19-6591-403d-a0f0-e0a65c6ea55d.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\bea9a56c-e02c-4d86-90f6-0fc30a0d8447.pdf",
+      "PackagePath": "staticwebassets\\uploads\\bea9a56c-e02c-4d86-90f6-0fc30a0d8447.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\ca862c66-3046-4d94-a5b7-a551943d37c7.pdf",
+      "PackagePath": "staticwebassets\\uploads\\ca862c66-3046-4d94-a5b7-a551943d37c7.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\e008cb46-ae74-4a0a-a773-ecffa546d3f9.jpg",
+      "PackagePath": "staticwebassets\\uploads\\e008cb46-ae74-4a0a-a773-ecffa546d3f9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\e0c608e7-3138-44d5-9ef0-9e8e449276d3.pdf",
+      "PackagePath": "staticwebassets\\uploads\\e0c608e7-3138-44d5-9ef0-9e8e449276d3.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\e47230aa-41de-4665-b542-887509da8da7.png",
+      "PackagePath": "staticwebassets\\uploads\\e47230aa-41de-4665-b542-887509da8da7.png"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\f6c4ac59-50ab-45a9-9882-a40f55ae08ab.pdf",
+      "PackagePath": "staticwebassets\\uploads\\f6c4ac59-50ab-45a9-9882-a40f55ae08ab.pdf"
+    },
+    {
+      "Id": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\wwwroot\\uploads\\f719bba5-cf4c-4b1e-b46f-1f363c7a026e.pdf",
+      "PackagePath": "staticwebassets\\uploads\\f719bba5-cf4c-4b1e-b46f-1f363c7a026e.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TaskOneDraft.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TaskOneDraft.props",
+      "PackagePath": "build\\TaskOneDraft.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TaskOneDraft.props",
+      "PackagePath": "buildMultiTargeting\\TaskOneDraft.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TaskOneDraft.props",
+      "PackagePath": "buildTransitive\\TaskOneDraft.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

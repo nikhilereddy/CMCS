@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|c:\\users\\david\\onedrive\\documents\\github\\prog6212-poe-st10338305\\taskonedraft\\views\\claims\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|solutionrelative:taskonedraft\\views\\claims\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|c:\\users\\david\\onedrive\\documents\\github\\prog6212-poe-st10338305\\taskonedraft\\views\\claims\\claims.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|solutionrelative:taskonedraft\\views\\claims\\claims.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|c:\\users\\david\\onedrive\\documents\\github\\prog6212-poe-st10338305\\taskonedraft\\views\\claims\\lecturers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|solutionrelative:taskonedraft\\views\\claims\\lecturers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|c:\\users\\david\\onedrive\\documents\\github\\prog6212-poe-st10338305\\taskonedraft\\views\\claims\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|solutionrelative:taskonedraft\\views\\claims\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8FAFED38-BF2E-4D5B-B1C9-36573A9BF1E0}|TaskOneDraft\\TaskOneDraft.csproj|c:\\users\\david\\onedrive\\documents\\github\\prog6212-poe-st10338305\\taskonedraft\\views\\claims\\viewhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -144,11 +144,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Claims.cshtml",
               "DocumentMoniker": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\Views\\Claims\\Claims.cshtml",
               "RelativeDocumentMoniker": "TaskOneDraft\\Views\\Claims\\Claims.cshtml",
@@ -161,15 +161,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "List.cshtml",
               "DocumentMoniker": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\Views\\Claims\\List.cshtml",
               "RelativeDocumentMoniker": "TaskOneDraft\\Views\\Claims\\List.cshtml",
               "ToolTip": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\Views\\Claims\\List.cshtml",
               "RelativeToolTip": "TaskOneDraft\\Views\\Claims\\List.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-08-16T07:19:35.418Z"
+              "WhenOpened": "2024-08-16T07:19:35.418Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -221,7 +222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Lecturers.cshtml",
               "DocumentMoniker": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\Views\\Claims\\Lecturers.cshtml",
               "RelativeDocumentMoniker": "TaskOneDraft\\Views\\Claims\\Lecturers.cshtml",
@@ -233,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "GenReport.cshtml",
               "DocumentMoniker": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\Views\\Claims\\GenReport.cshtml",
               "RelativeDocumentMoniker": "TaskOneDraft\\Views\\Claims\\GenReport.cshtml",
@@ -241,8 +242,7 @@
               "RelativeToolTip": "TaskOneDraft\\Views\\Claims\\GenReport.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-21T14:53:09.091Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-21T14:53:09.091Z"
             },
             {
               "$type": "Document",

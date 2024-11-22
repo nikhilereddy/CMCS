@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "QReboxuQRI2+9EQ/HmhAYE6f9UBv/bt//iqdgSpfEk0=",
+  "Hash": "3pmVoltTNpXlVmbuMSpxnhPctn5yZZ5w2MjkcgEYoBg=",
   "Source": "TaskOneDraft",
   "BasePath": "_content/TaskOneDraft",
   "Mode": "Default",
@@ -2852,6 +2852,27 @@
       "OriginalItemSpec": "wwwroot\\uploads\\0a2798ca-cc8e-474c-8ffa-0e1dd4e868b3.png"
     },
     {
+      "Identity": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg",
+      "SourceId": "TaskOneDraft",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\",
+      "BasePath": "_content/TaskOneDraft",
+      "RelativePath": "uploads/106f17ea-a048-43f8-8213-0d8c275abf4e#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "51h9u5afxk",
+      "Integrity": "h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg"
+    },
+    {
       "Identity": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt",
       "SourceId": "TaskOneDraft",
       "SourceType": "Discovered",
@@ -2955,6 +2976,48 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\4493276a-f0e7-4a60-b382-0a08a5cb52e5.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg",
+      "SourceId": "TaskOneDraft",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\",
+      "BasePath": "_content/TaskOneDraft",
+      "RelativePath": "uploads/4759ff3d-2a7f-4cf5-b735-44597cc49d6b#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "51h9u5afxk",
+      "Integrity": "h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg",
+      "SourceId": "TaskOneDraft",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\",
+      "BasePath": "_content/TaskOneDraft",
+      "RelativePath": "uploads/4fb0ccff-e5b7-49ba-962f-80608122e85a#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwppajokil",
+      "Integrity": "W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg"
     },
     {
       "Identity": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\5456c126-11bc-4906-990e-c50933f9c413.jpg",
@@ -11728,6 +11791,88 @@
       ]
     },
     {
+      "Route": "uploads/106f17ea-a048-43f8-8213-0d8c275abf4e.51h9u5afxk.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "125869"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 13:45:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "51h9u5afxk"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/106f17ea-a048-43f8-8213-0d8c275abf4e.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/106f17ea-a048-43f8-8213-0d8c275abf4e.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "125869"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 13:45:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE="
+        }
+      ]
+    },
+    {
       "Route": "uploads/16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt",
       "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt",
       "Selectors": [],
@@ -12134,6 +12279,170 @@
         {
           "Name": "integrity",
           "Value": "sha256-Y08fntu5s9pzpvgnBQPHmKYYC/1vy+PCyZ8tMAPDig8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4759ff3d-2a7f-4cf5-b735-44597cc49d6b.51h9u5afxk.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "125869"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 13:45:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "51h9u5afxk"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "125869"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 13:45:15 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4fb0ccff-e5b7-49ba-962f-80608122e85a.bwppajokil.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "179678"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 14:07:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwppajokil"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg",
+      "AssetFile": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\wwwroot\\uploads\\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "179678"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 22 Nov 2024 14:07:45 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q="
         }
       ]
     },

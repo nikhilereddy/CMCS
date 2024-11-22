@@ -1332,6 +1332,24 @@
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\0a2798ca-cc8e-474c-8ffa-0e1dd4e868b3.png'))</OriginalItemSpec>
     </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaskOneDraft</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaskOneDraft</BasePath>
+      <RelativePath>uploads/106f17ea-a048-43f8-8213-0d8c275abf4e.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>51h9u5afxk</Fingerprint>
+      <Integrity>h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\106f17ea-a048-43f8-8213-0d8c275abf4e.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\16a339a2-d3eb-421a-aed5-7652b4c4df7b.txt'))">
       <SourceType>Package</SourceType>
       <SourceId>TaskOneDraft</SourceId>
@@ -1421,6 +1439,42 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4493276a-f0e7-4a60-b382-0a08a5cb52e5.pdf'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaskOneDraft</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaskOneDraft</BasePath>
+      <RelativePath>uploads/4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>51h9u5afxk</Fingerprint>
+      <Integrity>h8/lHdQzw4r/qN5XGrCyPGRRyrrqUXxEemcKCv1fnGE=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4759ff3d-2a7f-4cf5-b735-44597cc49d6b.jpg'))</OriginalItemSpec>
+    </StaticWebAsset>
+    <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg'))">
+      <SourceType>Package</SourceType>
+      <SourceId>TaskOneDraft</SourceId>
+      <ContentRoot>$(MSBuildThisFileDirectory)..\staticwebassets\</ContentRoot>
+      <BasePath>_content/TaskOneDraft</BasePath>
+      <RelativePath>uploads/4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg</RelativePath>
+      <AssetKind>All</AssetKind>
+      <AssetMode>All</AssetMode>
+      <AssetRole>Primary</AssetRole>
+      <RelatedAsset></RelatedAsset>
+      <AssetTraitName></AssetTraitName>
+      <AssetTraitValue></AssetTraitValue>
+      <Fingerprint>bwppajokil</Fingerprint>
+      <Integrity>W0WpICQ111lkbH/t9C5as+wZevHG87Q07IRqEYGxV3Q=</Integrity>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\4fb0ccff-e5b7-49ba-962f-80608122e85a.jpg'))</OriginalItemSpec>
     </StaticWebAsset>
     <StaticWebAsset Include="$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\5456c126-11bc-4906-990e-c50933f9c413.jpg'))">
       <SourceType>Package</SourceType>

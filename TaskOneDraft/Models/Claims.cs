@@ -46,6 +46,10 @@ namespace TaskOneDraft.Models
         {
             File = new HashSet<FilesModel>();
         }
+        public double? OvertimeHours { get; set; } 
+        public double? OvertimeRate { get; set; } 
+        public double OvertimePay => (OvertimeHours ?? 0) * (OvertimeRate ?? 0); 
+
 
     }
 }

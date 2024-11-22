@@ -4,7 +4,6 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
 
 <style>
-    /* Container to ensure max-width and centered content */
     .content-wrapper {
         max-width: 1200px;
         margin: 0 auto;
@@ -12,117 +11,124 @@
     }
 
     h2 {
-        color: #333;
+        color: #4a4a4a;
         text-align: center;
         font-weight: bold;
-        margin-bottom: 30px;
-        text-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
-    }
-
-    .table-container {
-        width: 100%;
-        margin-top: 20px;
-        overflow-x: auto; /* Adds scrolling if needed */
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Shadow for better depth */
-        border-radius: 8px; /* Rounded corners */
-        background-color: white; /* Clean white background */
-        padding: 10px; /* Add some padding for better appearance */
-    }
-
-    .table {
-        width: 100%;
-        border-collapse: separate;
-        border-spacing: 0 8px; /* Add spacing between rows */
-    }
-
-    .table thead th {
-        background-color:crimson; /* More neutral modern blue */
-        color: white;
-        text-align: center;
-        padding: 15px;
-        white-space: nowrap;
-        font-size: 16px;
-    }
-
-    .table td {
-        background-color: #f9f9f9;
-        text-align: center;
-        padding: 12px;
-        vertical-align: middle;
-        border-bottom: 1px solid #ddd;
-        font-size: 14px;
-    }
-
-    .claim-row {
-        background-color: #e0f7fa; /* Light background for better readability */
-    }
-
-    .btn-primary {
-        background-color: #00bcd4;
-        border: none;
-        padding: 6px 12px;
-        border-radius: 5px;
-        cursor: pointer;
-        transition: background-color 0.3s;
-        color: white;
-    }
-
-    .btn-primary:hover {
-        background-color: #008b8b;
-    }
-
-    .btn-primary i {
-        margin-right: 5px; /* Add some space between icon and text */
-    }
-
-    .btn-reset {
-        background-color: #ff6347; /* Tomato color */
-        border: none;
-        padding: 6px 12px;
-        border-radius: 5px;
-        cursor: pointer;
-        transition: background-color 0.3s;
-    }
-
-    .btn-reset:hover {
-        background-color: #d9534f;
-        color: white;
+        margin-bottom: 15px;
     }
 
     .search-container {
-        margin-bottom: 30px;
-        text-align: center; /* Center align the search inputs */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 20px;
     }
 
     .search-input {
         border: 2px solid #00bcd4;
-        border-radius: 6px;
+        border-radius: 5px;
         padding: 8px 12px;
-        margin-right: 10px;
-        width: 200px;
+        width: 250px;
     }
 
-    .file-name {
-        display: inline-block;
+    .btn-reset {
+        background-color: #ff6b6b;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
     }
 
-    /* Responsive: Ensure the page looks good on smaller screens */
-    
+        .btn-reset:hover {
+            background-color: #d9534f;
+        }
+
+    .table-container {
+        margin-top: 20px;
+        border-radius: 10px;
+        background-color: #ffffff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        overflow-x: auto;
+    }
+
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .table th {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            white-space: nowrap;
+        }
+
+        .table td {
+            text-align: center;
+            padding: 12px;
+            vertical-align: middle;
+            border-bottom: 1px solid #ddd;
+        }
+
+    .claim-row:nth-child(odd) {
+        background-color: #f8f9fa;
+    }
+
+    .claim-row:nth-child(even) {
+        background-color: #e9ecef;
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        border: none;
+        padding: 6px 12px;
+        border-radius: 5px;
+        color: white;
+    }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+        }
+
+    ul {
+        margin: 0;
+        padding: 0;
+    }
+
+    li {
+        list-style: none;
+    }
+
+    max-width: 768px {
+        .search-input
+
+    {
+        width: 100%;
+    }
+
+    .btn-reset {
+        width: 100%;
+    }
+
+    }
 </style>
-<!--View that displays all the claims of that specific user-->
 
 <div class="content-wrapper">
     <h2>Claim History</h2>
-    <h2>Below you can find a list of your previous claims</h2>
+    <p class="text-center text-muted">Below you can find a list of your previous claims</p>
 
     <div class="search-container">
         <input type="text" id="claimIdInput" class="search-input" placeholder="Enter Claim ID">
         <button id="resetButton" class="btn-reset">Reset</button>
     </div>
+
     @if (Model.Any())
     {
         <div class="table-container">
-            <table class="table table-hover">
+            <table class="table table-striped table-hover">
                 <thead>
                     <tr>
                         <th>Claim ID</th>
@@ -133,7 +139,6 @@
                         <th>Date Submitted</th>
                         <th>Claim Status</th>
                         <th>Files</th>
-
                     </tr>
                 </thead>
                 <tbody id="claimsTableBody">
@@ -147,17 +152,15 @@
                             <td>@claim.DescriptionOfWork</td>
                             <td>@claim.DateSubmitted.ToString("yyyy-MM-dd")</td>
                             <td>@claim.ClaimStatus</td>
-
                             <td>
                                 @if (claim.File.Any())
                                 {
-                                    <ul style="list-style: none; padding: 0;">
+                                    <ul>
                                         @foreach (var file in claim.File)
                                         {
                                             <li>
-                                                <span>@file.FileName</span>
                                                 <a href="@Url.Action("DownloadFile", "Claims", new { id = file.FileId })" class="btn btn-primary btn-sm">
-                                                    <i class="fas fa-download"></i> Download
+                                                    <i class="fas fa-download"></i> Download (@file.FileName)
                                                 </a>
                                             </li>
                                         }
@@ -165,7 +168,7 @@
                                 }
                                 else
                                 {
-                                    <p>No files attached</p>
+                                    <span class="text-muted">No files attached</span>
                                 }
                             </td>
                         </tr>
@@ -176,9 +179,12 @@
     }
     else
     {
-        <p class="alert alert-warning">No claims found.</p>
+        <div class="alert alert-warning text-center mt-4">
+            <i class="fas fa-exclamation-circle"></i> No claims found.
+        </div>
     }
 </div>
+
 
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>

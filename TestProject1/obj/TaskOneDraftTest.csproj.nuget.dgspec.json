@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TestProject1\\TaskOneDraftTest.csproj": {}
+    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TestProject1\\TaskOneDraftTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\TaskOneDraft.csproj": {
+    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\TaskOneDraft.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\TaskOneDraft.csproj",
+        "projectUniqueName": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\TaskOneDraft.csproj",
         "projectName": "TaskOneDraft",
-        "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\TaskOneDraft.csproj",
+        "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\TaskOneDraft.csproj",
         "packagesPath": "C:\\Users\\David\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\obj\\",
+        "outputPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -43,13 +43,22 @@
         "restoreAuditProperties": {
           "enableAudit": "true",
           "auditLevel": "low",
-          "auditMode": "direct"
-        }
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.11.0, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.0, )"
+            },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
               "version": "[8.0.7, )"
@@ -60,7 +69,7 @@
             },
             "Microsoft.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[8.0.7, )"
+              "version": "[8.0.8, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -86,6 +95,10 @@
               "target": "Package",
               "version": "[8.0.3, )"
             },
+            "iTextSharp": {
+              "target": "Package",
+              "version": "[5.5.13.4, )"
+            },
             "toastr": {
               "target": "Package",
               "version": "[2.1.1, )"
@@ -110,18 +123,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TestProject1\\TaskOneDraftTest.csproj": {
+    "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TestProject1\\TaskOneDraftTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TestProject1\\TaskOneDraftTest.csproj",
+        "projectUniqueName": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TestProject1\\TaskOneDraftTest.csproj",
         "projectName": "TaskOneDraftTest",
-        "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TestProject1\\TaskOneDraftTest.csproj",
+        "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TestProject1\\TaskOneDraftTest.csproj",
         "packagesPath": "C:\\Users\\David\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TestProject1\\obj\\",
+        "outputPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TestProject1\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -143,8 +156,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\TaskOneDraft.csproj": {
-                "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-part-2-ST10338305\\---With boot\\TaskOneDraft\\TaskOneDraft.csproj"
+              "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\TaskOneDraft.csproj": {
+                "projectPath": "C:\\Users\\David\\OneDrive\\Documents\\GitHub\\prog6212-poe-ST10338305\\TaskOneDraft\\TaskOneDraft.csproj"
               }
             }
           }
@@ -157,13 +170,22 @@
         "restoreAuditProperties": {
           "enableAudit": "true",
           "auditLevel": "low",
-          "auditMode": "direct"
-        }
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.8, )"
+            },
             "Microsoft.EntityFrameworkCore.InMemory": {
               "target": "Package",
               "version": "[8.0.8, )"
@@ -205,7 +227,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.204/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -68,7 +68,30 @@
                     <input asp-for="RateHour" class="form-control" id="ratePerHour" required /> <!-- Input field for Rate Per Hour with validation -->
                     <span asp-validation-for="RateHour" class="text-danger"></span> <!-- Validation message for Rate Per Hour -->
                 </div>
+            </div>        <!-- Overtime Section -->
+        <div class="form-group">
+            <label>
+                <input type="checkbox" id="addOvertime" /> Add Overtime
+            </label>
+        </div>
+        <div id="overtimeFields" style="display: none;">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="OvertimeHours">Overtime Hours</label>
+                        <input asp-for="OvertimeHours" class="form-control" id="overtimeHours" />
+                        <span asp-validation-for="OvertimeHours" class="text-danger" />
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label asp-for="OvertimeRate">Overtime Rate</label>
+                        <input asp-for="OvertimeRate" class="form-control" id="overtimeRate" readonly />
+                        <span asp-validation-for="OvertimeRate" class="text-danger"></span>
+                    </div>
+                </div>
             </div>
+        </div>
             <div class="col-md-12">
                 <!-- Column for description of work input -->
                 <div class="form-group">
@@ -97,7 +120,6 @@
 </div>
 
 
-
 @section Scripts {
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
@@ -108,45 +130,76 @@
 
     <script>
         $(document).ready(function () {
+            // Toggle overtime fields
+            $('#addOvertime').change(function () {
+                if (this.checked) {
+                    $('#overtimeFields').slideDown();
+                    calculateOvertimeRate(); // Populate overtime rate dynamically
+                } else {
+                    $('#overtimeFields').slideUp();
+                    $('#overtimeHours').val('');
+                    $('#overtimeRate').val('');
+                }
+            });
+
+            // Calculate overtime rate dynamically
+            function calculateOvertimeRate() {
+                const ratePerHour = parseFloat($('#ratePerHour').val()) || 0;
+                const overtimeRate = ratePerHour * 1.5;
+                $('#overtimeRate').val(overtimeRate.toFixed(2)); // Set calculated overtime rate
+            }
+
+            // Calculate total amount dynamically
+            function calculateTotal() {
+                const hoursWorked = parseFloat($('#hoursWorked').val()) || 0;
+                const ratePerHour = parseFloat($('#ratePerHour').val()) || 0;
+                const overtimeHours = parseFloat($('#overtimeHours').val()) || 0;
+                const overtimeRate = parseFloat($('#overtimeRate').val()) || 0;
+
+                const normalPay = hoursWorked * ratePerHour;
+                const overtimePay = overtimeHours * overtimeRate;
+                const totalAmount = normalPay + overtimePay;
+
+                $('#totalAmount').val(totalAmount.toFixed(2)); // Update total amount field
+            }
+
+
+            // Bind validations and calculations to input changes
+            $('#hoursWorked, #ratePerHour, #overtimeHours').on('input', function () {
+                if (validateInputs()) {
+                    calculateOvertimeRate();
+                    calculateTotal();
+                }
+            });
+
+            // Validate dates on change
+            $('#ClaimsPeriodStart, #ClaimsPeriodEnd').on('change', function () {
+                validateInputs();
+            });
+
+            // Form submission validation
+            // Handle form submission with Toastr notifications
             $('#claimForm').on('submit', function (event) {
                 event.preventDefault();
 
-                // Clear previous toastr messages
                 toastr.clear();
 
-                // Validate required fields
-                var isValid = true;
-                $('#claimForm input[required]').each(function () {
-                    if ($(this).val() === '') {
-                        isValid = false;
-                        return false; // Break out of the loop
-                    }
-                });
+                let hoursWorked = parseFloat($('#hoursWorked').val()) || 0;
+                let ratePerHour = parseFloat($('#ratePerHour').val()) || 0;
+                let overtimeHours = parseFloat($('#overtimeHours').val()) || 0;
+                let overtimeRate = parseFloat($('#overtimeRate').val()) || 0;
 
-                if (!isValid) {
-                    toastr.error('Error: Details missing. Please fill in all required fields.', 'Form Error', {
-                        "positionClass": "toast-top-right",
-                        "timeOut": "5000",
-                        "closeButton": true,
-                        "progressBar": true
-                    });
-                    return; // Prevent further execution
-                }
+                let normalPay = hoursWorked * ratePerHour;
+                let overtimePay = overtimeHours * overtimeRate;
+                let totalAmount = normalPay + overtimePay;
 
-                // If valid, calculate total amount
-                var hoursWorked = parseFloat($('#hoursWorked').val()) || 0;
-                var ratePerHour = parseFloat($('#ratePerHour').val()) || 0;
-                var totalAmount = hoursWorked * ratePerHour;
-
-                // Show amount calculated toastr
-                toastr.success('Total amount due: ' + totalAmount.toFixed(2), 'Amount Calculated', {
+                toastr.success('Total amount due: R' + totalAmount.toFixed(2), 'Amount Calculated', {
                     "positionClass": "toast-top-right",
                     "timeOut": "5000",
                     "closeButton": true,
                     "progressBar": true
                 });
 
-                // Show submission success toastr after a delay
                 setTimeout(function () {
                     toastr.success('Claim has been submitted successfully!', 'Submission Successful', {
                         "positionClass": "toast-top-right",
@@ -155,12 +208,12 @@
                         "progressBar": true
                     });
 
-                    // Delay form submission to allow toastr to show
                     setTimeout(function () {
-                        $('#claimForm')[0].submit();
+                        $('#claimForm')[0].submit(); // Submit the form
                     }, 1000);
                 }, 1000);
             });
         });
+  
     </script>
 }

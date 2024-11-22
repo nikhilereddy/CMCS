@@ -58,7 +58,7 @@
                     <!-- Display claim status icon based on whether the claim is approved, rejected, or pending -->
                     <td class="text-center">
                         <span title="@(claim.ClaimStatus)">
-                            @if (claim.ClaimStatus == "Approve")
+                            @if (claim.ClaimStatus == "Approved")
                             {
                                 <i class="fas fa-check" style="color: green;"></i> <!-- Green checkmark for approved claimss -->
                             }

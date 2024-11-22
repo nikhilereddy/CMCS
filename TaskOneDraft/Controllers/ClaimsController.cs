@@ -1,7 +1,10 @@
-﻿using Microsoft.AspNetCore.Authorization;
+﻿using iTextSharp.text;
+using iTextSharp.text.pdf;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using System.Drawing.Printing;
 using System.Security.Claims;
 using TaskOneDraft.Areas.Identity.Data;
 using TaskOneDraft.Models;
@@ -23,8 +26,65 @@ namespace TaskOneDraft.Controllers
             this.webHostEnvironment = webHostEnvironment;
             _userManager = userManager;     
         }
+        [HttpGet]
+        public IActionResult GenReport(string lecturerId)
+        {
+            ViewBag.LecturerId = lecturerId;
+            return View();
+        }
 
-        //http get
+        [HttpPost]
+        public IActionResult GenReport(string lecturerId, DateTime startDate, DateTime endDate)
+        {
+            // Fetch all claims for the specific lecturer within the date range
+            var claims = _context.Claims
+                .Where(c => c.UserID == lecturerId && c.DateSubmitted >= startDate && c.DateSubmitted <= endDate)
+                .ToList();
+
+            if (!claims.Any())
+            {
+                TempData["ErrorMessage"] = "No claims found within the specified date range.";
+                return RedirectToAction("List");
+            }
+
+            // Separate claims by status
+            var approvedClaims = claims.Where(c => c.ClaimStatus == "Approved").ToList();
+            var otherStatusClaims = claims.Where(c => c.ClaimStatus != "Approved").ToList();
+
+            // Generate PDF report
+            var pdfBytes = GeneratePdf(approvedClaims, otherStatusClaims, startDate, endDate);
+
+            // Return the PDF file
+            return File(pdfBytes, "application/pdf", $"claim{startDate:yyyyMMdd}-{endDate:yyyyMMdd}.pdf");
+        }
+        [HttpPost]
+        public JsonResult ValidateClaims(string lecturerId, DateTime startDate, DateTime endDate)
+        {
+            var claims = _context.Claims
+                .Where(c => c.UserID == lecturerId && c.DateSubmitted >= startDate && c.DateSubmitted <= endDate)
+                .ToList();
+
+            return Json(claims.Any());
+        }
+
+        public async Task<IActionResult> Lecturers()
+        {
+            var users = await _userManager.Users.ToListAsync(); //fetching all users
+
+            var lecturers = new List<IdentityUser>(); //list to store lecturers
+
+            foreach (var user in users)
+            {
+                var roles = await _userManager.GetRolesAsync(user); //fetch roles of each user
+                if (!roles.Contains("Admin")) //exclude users with the "Admin" role
+                {
+                    lecturers.Add(user); //add non-admin users to lecturers list
+                }
+            }
+
+            return View(lecturers); //pass the filtered list of users to the view
+        }
+
         [HttpGet]
 
       
@@ -43,7 +103,25 @@ namespace TaskOneDraft.Controllers
         }
 
 
-       
+
+        private double calculateTax(double taxInc)
+        {
+            if (taxInc <= 237100)
+                return taxInc * 0.18;
+            else if (taxInc <= 370500)
+                return 42678 + (taxInc - 237100) * 0.26;
+            else if (taxInc <= 512800)
+                return 77362 + (taxInc - 370500) * 0.31;
+            else if (taxInc <= 673000)
+                return 121475 + (taxInc - 512800) * 0.36;
+            else if (taxInc <= 857900)
+                return 179147 + (taxInc - 673000) * 0.39;
+            else if (taxInc <= 1817000)
+                return 251258 + (taxInc - 857900) * 0.41;
+            else
+                return 644489 + (taxInc - 1817000) * 0.45;
+        }
+
         [HttpPost]
         public async Task<IActionResult> Claims(Claims claims, IFormFile supportingDocument)
         {
@@ -54,8 +132,26 @@ namespace TaskOneDraft.Controllers
             Console.WriteLine($"Assigned UserID: {claims.UserID}"); // Log assigned userId
             ModelState.Remove("UserID");
             claims.ClaimStatus = "Pending"; //set claim status to "pending"
+            var valid = new Validator();
+            var validRes = valid.Validate(claims);
             ModelState.Remove("ClaimStatus");
+            // Set the claim status based on validation
+            if (validRes.IsValid)
+            {
+                claims.ClaimStatus = "Pending";
+            }
+            else
+            {
+                claims.ClaimStatus = "Rejected";
+
+
+            }
             ModelState.Remove("DateSubmitted");
+            ModelState.Remove("RateHour");
+            ModelState.Remove("HoursWorked");
+            ModelState.Remove("OvertimeHours");
+            ModelState.Remove("OvertimeRate");
+
             // Handling the supporting document
             if (supportingDocument != null && supportingDocument.Length > 0)
             {
@@ -90,6 +186,16 @@ namespace TaskOneDraft.Controllers
 
             if (ModelState.IsValid)
             {
+                claims.DateSubmitted = DateTime.Now;
+
+                // Calculate total amount
+                claims.TotalAmount = claims.HoursWorked * claims.RateHour;
+
+                // Add overtime to total if applicable
+                if (claims.OvertimeHours.HasValue && claims.OvertimeRate.HasValue)
+                {
+                    claims.TotalAmount += claims.OvertimeHours.Value * claims.OvertimeRate.Value;
+                }
                 Console.WriteLine("ModelState is valid"); // Log valid model state
                 claims.DateSubmitted = DateTime.Now;
                 claims.TotalAmount = claims.HoursWorked * claims.RateHour; //calculate total amount
@@ -209,7 +315,7 @@ namespace TaskOneDraft.Controllers
             Console.WriteLine($"Claim found: ID = {claim.ID}, Status = {claim.ClaimStatus}");
 
             // Update the claim's status to "Approve".
-            claim.ClaimStatus = "Approve";
+            claim.ClaimStatus = "Approved";
 
             // Save the changes to the database.
             _context.SaveChanges();
@@ -269,7 +375,6 @@ namespace TaskOneDraft.Controllers
 
 
 
-
         public IActionResult ClaimSubmitted()
         {
             return View();
@@ -316,6 +421,81 @@ namespace TaskOneDraft.Controllers
             {
                 Console.WriteLine($"An error occurred: {ex.Message}");
                 return View("Error"); // Redirect to an error page if something goes wrong
+            }
+        }
+        private byte[] GeneratePdf(IEnumerable<Claims> paidClaims, IEnumerable<Claims> pendingOrRejectedClaims, DateTime startDate, DateTime endDate)
+        {
+            // Calculate totals for paid claims
+            var totalGrossPay = paidClaims.Sum(c => c.TotalAmount);
+            var totalTaxDeductions = paidClaims.Sum(c => calculateTax(c.TotalAmount));
+            var totalNetPay = totalGrossPay - totalTaxDeductions;
+            var totalOvertimeHours = paidClaims.Sum(c => c.OvertimeHours ?? 0);
+            var totalHoursWorked = paidClaims.Sum(c => c.HoursWorked);
+
+            using (var memoryStream = new MemoryStream())
+            {
+                var document = new Document(PageSize.A4, 40, 40, 40, 40); // Margins
+                var writer = PdfWriter.GetInstance(document, memoryStream);
+                document.Open();
+
+                // Add plain text header
+                document.Add(new Paragraph($"Claim Report"));
+                document.Add(new Paragraph($"Date Range: {startDate:yyyy-MM-dd} to {endDate:yyyy-MM-dd}"));
+                document.Add(new Paragraph(" ")); // Add space
+
+                // Add Processed Claims Section
+                document.Add(new Paragraph("Processed Claims (Paid or Approved):"));
+                if (paidClaims.Any())
+                {
+                    foreach (var claim in paidClaims)
+                    {
+                        document.Add(new Paragraph($"Claim ID: {claim.ID}"));
+                        document.Add(new Paragraph($"Lecturer ID: {claim.LecturerID}"));
+                        document.Add(new Paragraph($"Hours Worked: {claim.HoursWorked:F2}"));
+                        document.Add(new Paragraph($"Overtime Hours: {(claim.OvertimeHours ?? 0):F2}"));
+                        document.Add(new Paragraph($"Gross Pay: R{claim.TotalAmount:F2}"));
+                        document.Add(new Paragraph($"Net Pay: R{(claim.TotalAmount - calculateTax(claim.TotalAmount)):F2}"));
+                        document.Add(new Paragraph(" ")); // Add space between claims
+                    }
+                }
+                else
+                {
+                    document.Add(new Paragraph("No processed claims."));
+                }
+
+                document.Add(new Paragraph(" ")); // Add space
+
+                // Add Pending or Rejected Claims Section
+                document.Add(new Paragraph("Pending or Rejected Claims:"));
+                if (pendingOrRejectedClaims.Any())
+                {
+                    foreach (var claim in pendingOrRejectedClaims)
+                    {
+                        document.Add(new Paragraph($"Claim ID: {claim.ID}"));
+                        document.Add(new Paragraph($"Lecturer ID: {claim.LecturerID}"));
+                        document.Add(new Paragraph($"Status: {claim.ClaimStatus}"));
+                        document.Add(new Paragraph($"Gross Pay: R{claim.TotalAmount:F2}"));
+                        document.Add(new Paragraph($"Date Submitted: {claim.DateSubmitted:yyyy-MM-dd}"));
+                        document.Add(new Paragraph(" ")); // Add space between claims
+                    }
+                }
+                else
+                {
+                    document.Add(new Paragraph("No pending or rejected claims."));
+                }
+
+                document.Add(new Paragraph(" ")); // Add space
+
+                // Add Summary Section
+                document.Add(new Paragraph("Summary for Processed Claims:"));
+                document.Add(new Paragraph($"Total Hours Worked: {totalHoursWorked:F2}"));
+                document.Add(new Paragraph($"Total Overtime Hours: {totalOvertimeHours:F2}"));
+                document.Add(new Paragraph($"Total Gross Pay: R{totalGrossPay:F2}"));
+                document.Add(new Paragraph($"Total Tax Deductions: R{totalTaxDeductions:F2}"));
+                document.Add(new Paragraph($"Total Net Pay: R{totalNetPay:F2}"));
+
+                document.Close();
+                return memoryStream.ToArray();
             }
         }
 

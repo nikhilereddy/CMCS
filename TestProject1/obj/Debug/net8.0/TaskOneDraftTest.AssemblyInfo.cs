@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskOneDraftTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca6293bac75f3d4c99a31532cb0a177383ff0548")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08c59accb7501d2c37ca2058ab8baafa77a00dd5")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskOneDraftTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskOneDraftTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
